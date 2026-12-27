@@ -8,7 +8,7 @@ I'm a Data Scientist from São Paulo, Brazil. I work with machine learning and d
 **Projects**
 
 - [Hotel Booking Cancellation](https://github.com/liviabertoni/hotel-booking-cancellation): predicting cancellations and choosing which guests to contact
-- [Customer Segmentation](https://github.com/liviabertoni/customer-segmentation-ifood-case): finding out why a marketing campaign lost money and which customers to call next
+- [Customer Segmentation](https://github.com/liviabertoni/customer-segmentation-ifood-case): segmenting customers and choosing who the next marketing campaign should call
 
 **Tools**
 
